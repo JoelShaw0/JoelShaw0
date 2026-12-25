@@ -3,7 +3,7 @@
 I'm Joel and i'm currently a Software Engineer in the Central Florida Area.
 
 A bit of information about me:
-- 🔭 Check out my latest project [here](https://github.com/JoelShaw0/3D-Prototype](https://github.com/JoelShaw0/Sonar).
+- 🔭 Check out my latest project [here](https://github.com/JoelShaw0/Sonar).
 <!-- 🌱 I’m currently learning Microsoft Sharepoint, Python's Pandas Library, and Microsoft Power BI.-->
 - 💬 Ask me about what I'm working on or anything really.
 <!-- 📫 Email (joelshaw@knights.ucf.edu) is the best way to reach me. :)-->
